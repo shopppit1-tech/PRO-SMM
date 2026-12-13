@@ -1,5 +1,41 @@
 [
   {
+    "service": 43134,
+    "name": "Linkedin Profile / Company Followers [Instant Superfast] [5K] [30D Refill]",
+    "type": "Default",
+    "rate": "9.31",
+    "min": 100,
+    "max": 5000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": false,
+    "category": "PROVIDER BEST IN MARKET - LinkedIn"
+  },
+  {
+    "service": 43135,
+    "name": "Linkedin Profile / Company Followers [Instant Superfast] [20K] [30D Refill]",
+    "type": "Default",
+    "rate": "13.30",
+    "min": 10,
+    "max": 20000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": false,
+    "category": "PROVIDER BEST IN MARKET - LinkedIn"
+  },
+  {
+    "service": 43136,
+    "name": "Linkedin USA Profile / Company Followers [Instant Superfast] [20K] [30D Refill]",
+    "type": "Default",
+    "rate": "14.63",
+    "min": 10,
+    "max": 20000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": false,
+    "category": "PROVIDER BEST IN MARKET - LinkedIn"
+  },
+  {
     "service": 43057,
     "name": "🇸🇦 💙%100 Real Arabic  Instagram Like HQ 1K",
     "type": "Default",
@@ -4424,7 +4460,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [Cheapest]"
   },
   {
@@ -4436,7 +4472,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [Cheapest]"
   },
   {
@@ -6396,18 +6432,6 @@
     "category": "Instagram Followers [ Best Price ] ᴺᴱᵂ"
   },
   {
-    "service": 30428,
-    "name": "Instagram Followers [ Max 1M ] | 100% Real Accounts with Posts | Drop 20-30% | No Refill ⚠️ | Instant Start | Day 50K",
-    "type": "Default",
-    "rate": "0.798",
-    "min": 100,
-    "max": 1000000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Instagram Followers [ Best Price ] ᴺᴱᵂ"
-  },
-  {
     "service": 31249,
     "name": "Instagram Followers [ Max 500K ] | 100% Real Accounts with Posts | Cancel Enable | No Refill ⚠️ | Instant Start | Day 50K",
     "type": "Default",
@@ -8057,7 +8081,7 @@
     "type": "Default",
     "rate": "3.325",
     "min": 10,
-    "max": 10000000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -9903,7 +9927,7 @@
     "service": 28263,
     "name": "Instagram Views [5-10 Seconds Watch Time] [100K/D] [Instant]",
     "type": "Default",
-    "rate": "0.0205",
+    "rate": "0.0173",
     "min": 500,
     "max": 100000,
     "dripfeed": false,
@@ -20696,7 +20720,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -20708,7 +20732,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -20720,7 +20744,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -20732,7 +20756,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -25241,7 +25265,7 @@
     "type": "Default",
     "rate": "4.158",
     "min": 10,
-    "max": 130000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -29787,7 +29811,7 @@
     "service": 37350,
     "name": "Instagram Followers - [Real User: Refill 30D]",
     "type": "Default",
-    "rate": "3.78",
+    "rate": "3.50",
     "min": 2,
     "max": 500000,
     "dripfeed": false,
@@ -29835,7 +29859,7 @@
     "service": 37354,
     "name": "Instagram Followers - [Real User: Speed 30000/Days]",
     "type": "Default",
-    "rate": "6.30",
+    "rate": "4.20",
     "min": 2,
     "max": 500000,
     "dripfeed": false,
@@ -29847,7 +29871,7 @@
     "service": 37355,
     "name": "Instagram Followers - [Real Russian User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -29859,7 +29883,7 @@
     "service": 37356,
     "name": "Instagram Followers - [Real Ukraine User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -29871,7 +29895,7 @@
     "service": 37357,
     "name": "Instagram Followers - [Real Uzbekistan User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -29883,7 +29907,7 @@
     "service": 37358,
     "name": "Instagram Followers - [Real Kazakhstan User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -29895,7 +29919,7 @@
     "service": 37360,
     "name": "Instagram Followers - [Real Azerbaijan User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -29907,7 +29931,7 @@
     "service": 37362,
     "name": "Instagram Followers - [Real Kyrgyzstan User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -43456,7 +43480,7 @@
     "name": "YouTube Views - Suggested Views (2k-10k/day) | Good for Ranking | 30-Day Refill | Instant",
     "type": "Default",
     "rate": "2.352",
-    "min": 500,
+    "min": 100,
     "max": 150000000,
     "dripfeed": false,
     "refill": false,
@@ -43887,7 +43911,7 @@
     "service": 38578,
     "name": "♛ Youtube - Views S1 [ ADWORDS ] [ 2m-3m/day ] [ FAST APPROVAL ] 1-24 HRS",
     "type": "Default",
-    "rate": "0.84",
+    "rate": "0.182",
     "min": 500000,
     "max": 1000000000,
     "dripfeed": false,
@@ -43899,7 +43923,7 @@
     "service": 38579,
     "name": "♛ Youtube - Views S3 [ ADWORDS ] [ Min - 1M ] [ 10M/DAY ] 0-24HRS",
     "type": "Default",
-    "rate": "0.672",
+    "rate": "0.168",
     "min": 1000000,
     "max": 1000000000,
     "dripfeed": false,
@@ -57436,7 +57460,7 @@
     "name": "YouTube Ranking Views [3h - 1k-10k/d - 150m] [r30] [Best for Ranking]",
     "type": "Default",
     "rate": "2.352",
-    "min": 500,
+    "min": 100,
     "max": 150000000,
     "dripfeed": false,
     "refill": false,
@@ -57448,7 +57472,7 @@
     "name": "YouTube Ranking Views [3h - 1k/d - 150m] [r30] [Best for Ranking]",
     "type": "Default",
     "rate": "2.436",
-    "min": 500,
+    "min": 100,
     "max": 150000000,
     "dripfeed": false,
     "refill": false,
@@ -60363,7 +60387,7 @@
     "service": 40396,
     "name": "TikTok Video Views [1h - 50k/d - 50k] [r30]",
     "type": "Default",
-    "rate": "0.1064",
+    "rate": "0.112",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -60387,7 +60411,7 @@
     "service": 40398,
     "name": "TikTok Video Views [1h - 100k/d - 10m] ⛔",
     "type": "Default",
-    "rate": "0.0342",
+    "rate": "0.0336",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -60408,30 +60432,6 @@
     "category": "TikTok - Views [General]"
   },
   {
-    "service": 40400,
-    "name": "TikTok Video Views [1h - 20k/d - 2b] ⛔",
-    "type": "Default",
-    "rate": "0.0325",
-    "min": 100,
-    "max": 2147483647,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "TikTok - Views [General]"
-  },
-  {
-    "service": 40401,
-    "name": "TikTok Video Views [1h - 20k/d - 2b] ⛔",
-    "type": "Default",
-    "rate": "0.0479",
-    "min": 100,
-    "max": 10000000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "TikTok - Views [General]"
-  },
-  {
     "service": 40402,
     "name": "----------------------------------------------------------------------",
     "type": "Default",
@@ -60441,42 +60441,6 @@
     "dripfeed": false,
     "refill": false,
     "cancel": false,
-    "category": "TikTok - Views [General]"
-  },
-  {
-    "service": 40403,
-    "name": "TikTok Video Views [1h - 50k/d - 50k] ⛔",
-    "type": "Default",
-    "rate": "0.084",
-    "min": 100,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "TikTok - Views [General]"
-  },
-  {
-    "service": 40404,
-    "name": "TikTok Video Views [1h - 50k/d - 50k] [r30] ⛔",
-    "type": "Default",
-    "rate": "0.098",
-    "min": 100,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "TikTok - Views [General]"
-  },
-  {
-    "service": 40405,
-    "name": "TikTok Video Views [1h - 50k/d - 50k] [r365] ⛔",
-    "type": "Default",
-    "rate": "0.126",
-    "min": 100,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
     "category": "TikTok - Views [General]"
   },
   {
@@ -60540,22 +60504,10 @@
     "category": "TikTok - Views [General]"
   },
   {
-    "service": 40411,
-    "name": "----------------------------------------------------------------------",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 10000,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "TikTok - Views [General]"
-  },
-  {
     "service": 40412,
     "name": "TikTok Video Views [12h - 50k/d - 1m] [Insights] ⛔",
     "type": "Default",
-    "rate": "0.0717",
+    "rate": "0.0616",
     "min": 5000,
     "max": 10000000,
     "dripfeed": false,
@@ -60756,35 +60708,11 @@
     "category": "TikTok - Followers [General]"
   },
   {
-    "service": 40429,
-    "name": "----------------------------------------------------------------------",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 10000,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "TikTok - Followers [General]"
-  },
-  {
     "service": 40430,
     "name": "TikTok Followers [1h - 10k/d - 10k] [r30] [LQ]",
     "type": "Default",
     "rate": "12.628",
     "min": 100,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "TikTok - Followers [General]"
-  },
-  {
-    "service": 40431,
-    "name": "----------------------------------------------------------------------",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 10000,
     "max": 10000,
     "dripfeed": false,
     "refill": false,
@@ -60843,7 +60771,7 @@
     "service": 40436,
     "name": "TikTok Followers [1h - 20k/d - 1m] [r30] [Asia] [Turkey] ⛔",
     "type": "Default",
-    "rate": "6.0268",
+    "rate": "6.062",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -60879,7 +60807,7 @@
     "service": 40439,
     "name": "TikTok Followers [1h - 20k/d - 100k] [r30] [Asia] [English]",
     "type": "Default",
-    "rate": "18.2185",
+    "rate": "18.20",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -60891,7 +60819,7 @@
     "service": 40440,
     "name": "TikTok Followers [1h - 10k/d - 150k] [r30] [Asia]",
     "type": "Default",
-    "rate": "18.2028",
+    "rate": "18.20",
     "min": 10,
     "max": 150000,
     "dripfeed": false,
@@ -61167,7 +61095,7 @@
     "service": 40465,
     "name": "TikTok Followers [1h - 30k/d - 1m] [r30] [Turkey] [LQ] ⛔",
     "type": "Default",
-    "rate": "2.2736",
+    "rate": "2.268",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -61515,7 +61443,7 @@
     "service": 40494,
     "name": "TikTok Comments Random [1h - 10k/d - 15k] [English]",
     "type": "Default",
-    "rate": "6.1857",
+    "rate": "6.1889",
     "min": 5,
     "max": 15000,
     "dripfeed": false,
@@ -77672,7 +77600,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77684,7 +77612,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77696,7 +77624,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77708,7 +77636,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77720,7 +77648,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77732,7 +77660,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -77744,7 +77672,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook - Post Reactions [General]"
   },
   {
@@ -82143,7 +82071,7 @@
     "service": 43073,
     "name": "Instagram Followers - [Real Pakistan User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -82155,7 +82083,7 @@
     "service": 43074,
     "name": "Instagram Followers - [Real Bangladesh User]",
     "type": "Default",
-    "rate": "10.08",
+    "rate": "7.00",
     "min": 2,
     "max": 20000,
     "dripfeed": false,
@@ -82870,41 +82798,5 @@
     "refill": false,
     "cancel": false,
     "category": "NEW - Kick Live Stream Views"
-  },
-  {
-    "service": 43134,
-    "name": "Linkedin Profile / Company Followers [Instant Superfast] [5K] [30D Refill]",
-    "type": "Default",
-    "rate": "9.31",
-    "min": 100,
-    "max": 5000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "PROVIDER BEST IN MARKET - LinkedIn"
-  },
-  {
-    "service": 43135,
-    "name": "Linkedin Profile / Company Followers [Instant Superfast] [20K] [30D Refill]",
-    "type": "Default",
-    "rate": "13.30",
-    "min": 10,
-    "max": 20000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "PROVIDER BEST IN MARKET - LinkedIn"
-  },
-  {
-    "service": 43136,
-    "name": "Linkedin USA Profile / Company Followers [Instant Superfast] [20K] [30D Refill]",
-    "type": "Default",
-    "rate": "14.63",
-    "min": 10,
-    "max": 20000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "PROVIDER BEST IN MARKET - LinkedIn"
   }
 ]
