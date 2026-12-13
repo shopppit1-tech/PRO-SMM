@@ -917,7 +917,7 @@
     "type": "Default",
     "rate": "0.819",
     "min": 100,
-    "max": 10000000,
+    "max": 100000000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -939,24 +939,24 @@
     "service": 36816,
     "name": "TikTok Video Views | Instant Fast! | Speed 1M/D",
     "type": "Default",
-    "rate": "0.0378",
+    "rate": "0.0738",
     "min": 100,
     "max": 200000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
     "service": 36817,
     "name": "TikTok Video Views | Instant | Speed 2M/D",
     "type": "Default",
-    "rate": "0.0398",
+    "rate": "0.0776",
     "min": 100,
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -968,7 +968,7 @@
     "max": 1000000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -977,10 +977,10 @@
     "type": "Default",
     "rate": "0.0318",
     "min": 100,
-    "max": 2147483647,
+    "max": 8000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -989,10 +989,10 @@
     "type": "Default",
     "rate": "0.0381",
     "min": 100,
-    "max": 2147483647,
+    "max": 8000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -1004,7 +1004,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -1016,7 +1016,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views"
   },
   {
@@ -1095,7 +1095,7 @@
     "service": 36821,
     "name": "TikTok Video Views | Instant! | Speed 2M/D",
     "type": "Default",
-    "rate": "0.0875",
+    "rate": "0.105",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -1107,7 +1107,7 @@
     "service": 36832,
     "name": "TikTok Video Views | Super Fast! | Speed 1M/D",
     "type": "Default",
-    "rate": "0.0308",
+    "rate": "0.0432",
     "min": 100,
     "max": 1000000,
     "dripfeed": false,
@@ -1119,7 +1119,7 @@
     "service": 36835,
     "name": "TikTok Video Views | Instant Fast! | Speed 500K/D",
     "type": "Default",
-    "rate": "0.0314",
+    "rate": "0.0439",
     "min": 100,
     "max": 5000000,
     "dripfeed": false,
@@ -3687,7 +3687,7 @@
     "service": 36643,
     "name": "Instagram Likes",
     "type": "Default",
-    "rate": "0.2527",
+    "rate": "0.1995",
     "min": 10,
     "max": 10000000,
     "dripfeed": false,
@@ -3699,9 +3699,9 @@
     "service": 36646,
     "name": "Instagram - Likes",
     "type": "Default",
-    "rate": "0.2527",
+    "rate": "0.1995",
     "min": 10,
-    "max": 1000000,
+    "max": 10000000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -3728,7 +3728,7 @@
     "max": 500000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok View Service [ New ]"
   },
   {
@@ -3764,7 +3764,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 💰]  ᴺᴱᵂ"
   },
   {
@@ -3776,7 +3776,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 💰]  ᴺᴱᵂ"
   },
   {
@@ -3788,7 +3788,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 💰]  ᴺᴱᵂ"
   },
   {
@@ -3800,7 +3800,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 💰]  ᴺᴱᵂ"
   },
   {
@@ -4659,7 +4659,7 @@
     "service": 32091,
     "name": "TikTok Custom Comments [ New ]",
     "type": "Custom Comments",
-    "rate": "4.3225",
+    "rate": "7.98",
     "min": 5,
     "max": 10000,
     "dripfeed": false,
@@ -4796,7 +4796,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Cheapest 💥 ] ᴺᴱᵂ"
   },
   {
@@ -4808,7 +4808,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Cheapest 💥 ] ᴺᴱᵂ"
   },
   {
@@ -4820,7 +4820,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Cheapest 💥 ] ᴺᴱᵂ"
   },
   {
@@ -4832,7 +4832,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Fast Speed ] ᴺᴱᵂ"
   },
   {
@@ -4844,7 +4844,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Fast Speed ] ᴺᴱᵂ"
   },
   {
@@ -4856,7 +4856,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ] [ Fast Speed ] ᴺᴱᵂ"
   },
   {
@@ -4904,7 +4904,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Cheap Price ] ᴺᴱᵂ"
   },
   {
@@ -4916,7 +4916,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Cheap Price ] ᴺᴱᵂ"
   },
   {
@@ -4928,7 +4928,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Video Views [ Cheapest ] [ S2 ] ᴺᴱᵂ"
   },
   {
@@ -4940,7 +4940,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Video Views [ Cheapest ⚡️] ᴺᴱᵂ"
   },
   {
@@ -4952,7 +4952,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Video Views [ Cheapest ⚡️] ᴺᴱᵂ"
   },
   {
@@ -6375,7 +6375,7 @@
     "service": 30338,
     "name": "Instagram Likes [NON DROP] [Max: 8K] [Start Time: 0-1 Hour] [Speed: 8K/Day] 💧🔥🔥",
     "type": "Default",
-    "rate": "0.6662",
+    "rate": "0.4954",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -6387,7 +6387,7 @@
     "service": 30275,
     "name": "Instagram Likes [Refill: 30D] [Max: 1.5M] [Start Time: 0 - 1 Hr] [Speed: Up to 100K/D] ⛔💧",
     "type": "Default",
-    "rate": "0.6825",
+    "rate": "0.5075",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -6560,7 +6560,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Cheapest 💥 ] ᴺᴱᵂ"
   },
   {
@@ -6860,7 +6860,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [Always Instant Service - 14.10.2025]"
   },
   {
@@ -6872,7 +6872,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [Always Instant Service - 14.10.2025]"
   },
   {
@@ -7064,7 +7064,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "SMM Provider"
   },
   {
@@ -7083,7 +7083,7 @@
     "service": 27264,
     "name": "TikTok - Video Views | Max 999M | 0-5 Minutes",
     "type": "Default",
-    "rate": "0.0639",
+    "rate": "0.0798",
     "min": 100,
     "max": 2147483647,
     "dripfeed": false,
@@ -7184,7 +7184,7 @@
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok [ Provider ]"
   },
   {
@@ -7256,7 +7256,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers"
   },
   {
@@ -7335,7 +7335,7 @@
     "service": 6485,
     "name": "TikTok - Followers | MQ 100K | 0-30 Min 🔥🔥🔝",
     "type": "Default",
-    "rate": "2.4444",
+    "rate": "2.6474",
     "min": 10,
     "max": 10000000,
     "dripfeed": false,
@@ -7364,7 +7364,7 @@
     "max": 5000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers"
   },
   {
@@ -7395,7 +7395,7 @@
     "service": 17299,
     "name": "TikTok - Followers | MQ 300K | Speed 5K P/H | Real Global Users | Non Drop | 100% Organic🔥🔥🔝",
     "type": "Default",
-    "rate": "2.38",
+    "rate": "3.5699",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -7407,12 +7407,12 @@
     "service": 16893,
     "name": "TikTok - Followers | MQ 50K | Instant Start | Speed 25K/Day | R30🔥🔥🔝",
     "type": "Default",
-    "rate": "1.176",
+    "rate": "4.20",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers"
   },
   {
@@ -7431,7 +7431,7 @@
     "service": 14899,
     "name": "Tiktok - Followers | MQ 500K | Speed 5-6K P/D | SuperInstant🔥🔥🔝",
     "type": "Default",
-    "rate": "4.7684",
+    "rate": "4.7686",
     "min": 10,
     "max": 10000,
     "dripfeed": false,
@@ -8007,7 +8007,7 @@
     "service": 13125,
     "name": "Tiktok Likes | MQ 200K | SuperInstant | Speed: 30K/Day | Always Works 🔥🔥🔝",
     "type": "Default",
-    "rate": "1.7461",
+    "rate": "1.7458",
     "min": 10,
     "max": 15000,
     "dripfeed": false,
@@ -8031,7 +8031,7 @@
     "service": 13126,
     "name": "Tiktok - Likes | MQ 500K | SuperInstant | Speed 150K/Day | R30🔥🔥🔝",
     "type": "Default",
-    "rate": "2.0369",
+    "rate": "2.0366",
     "min": 10,
     "max": 30000,
     "dripfeed": false,
@@ -8240,7 +8240,7 @@
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8252,7 +8252,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8264,7 +8264,7 @@
     "max": 20000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8276,7 +8276,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8295,7 +8295,7 @@
     "service": 17882,
     "name": "TikTok - Video Views | MQ 100M | Instant 🔥🔥 🔝",
     "type": "Default",
-    "rate": "0.0532",
+    "rate": "0.0665",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -8312,7 +8312,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8324,7 +8324,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8336,7 +8336,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8360,14 +8360,14 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
     "service": 18323,
     "name": "TikTok - Views | MQ 10M | Instant 🔥🔥 🔝",
     "type": "Default",
-    "rate": "0.0639",
+    "rate": "0.0798",
     "min": 100,
     "max": 2147483647,
     "dripfeed": false,
@@ -8384,7 +8384,7 @@
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -8756,14 +8756,14 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views [ 100% İnstant Completed ] ᴺᴱᵂ"
   },
   {
     "service": 14435,
     "name": "TikTok - Video Views | MQ 1B | Instant | Superfast 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.0532",
+    "rate": "0.0798",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -8792,14 +8792,14 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Testing TikTok"
   },
   {
     "service": 8463,
     "name": "TikTok - Views | MQ 10M | Instant 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.0487",
+    "rate": "0.0488",
     "min": 100,
     "max": 50000000,
     "dripfeed": false,
@@ -8816,7 +8816,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Testing TikTok"
   },
   {
@@ -8835,7 +8835,7 @@
     "service": 12607,
     "name": "TikTok - Video View | MQ 10M | Instant | Fast 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.133",
+    "rate": "0.1862",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -8852,7 +8852,7 @@
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Testing TikTok"
   },
   {
@@ -8900,7 +8900,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views Services [ UPDATE WORKİNG ] ᴺᴱᵂ"
   },
   {
@@ -8972,7 +8972,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ Best Price ]"
   },
   {
@@ -8984,7 +8984,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views [ Vip Speed / One Click Complete⚡ ] ᴺᴱᵂ"
   },
   {
@@ -8996,7 +8996,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views [ Vip Speed / One Click Complete⚡ ] ᴺᴱᵂ"
   },
   {
@@ -9008,7 +9008,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Video Views [ Update ] ᴺᴱᵂ"
   },
   {
@@ -9428,7 +9428,7 @@
     "max": 217545811,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "New Services 2025 [ February ]"
   },
   {
@@ -9440,7 +9440,7 @@
     "max": 217545811,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "New Services 2025 [ February ]"
   },
   {
@@ -11655,7 +11655,7 @@
     "service": 15343,
     "name": "Instagram - Power Likes | MQ 200K | High Quality | R60 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.7416",
+    "rate": "0.6085",
     "min": 1,
     "max": 200000,
     "dripfeed": false,
@@ -12171,7 +12171,7 @@
     "service": 2675,
     "name": "Instagram - Saves | MQ 15K | Instant 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.1542",
+    "rate": "0.1541",
     "min": 10,
     "max": 5000,
     "dripfeed": false,
@@ -12375,7 +12375,7 @@
     "service": 16463,
     "name": "Instagram - Reels Likes + Impression + Reach | MQ 50K | Instant | Speed 1-2K/Hour 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.8479",
+    "rate": "0.8428",
     "min": 100,
     "max": 100000,
     "dripfeed": false,
@@ -14864,7 +14864,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Views Services [ Refill Button Working ] ᴺᴱᵂ"
   },
   {
@@ -15020,7 +15020,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Video Views"
   },
   {
@@ -15068,7 +15068,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views ᴺᴱᵂ"
   },
   {
@@ -15080,7 +15080,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [Guaranteed ♻️]"
   },
   {
@@ -15092,7 +15092,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [Guaranteed ♻️]"
   },
   {
@@ -15495,7 +15495,7 @@
     "service": 27168,
     "name": "Instagram Likes [ 100% real account ] [ Start - Instant  ] [ Speed 200k/day 🚀 ] [ No refill 🚫 ] [ No Drop ]",
     "type": "Default",
-    "rate": "0.532",
+    "rate": "0.42",
     "min": 1,
     "max": 2000000,
     "dripfeed": false,
@@ -15507,7 +15507,7 @@
     "service": 27217,
     "name": "Instagram Likes [ 100% real account ] [ Start - Instant ] [ Speed 200k/day 🚀 ] [ 30 Days Refill ] [ No Drop ]",
     "type": "Default",
-    "rate": "0.546",
+    "rate": "0.448",
     "min": 1,
     "max": 2000000,
     "dripfeed": false,
@@ -15519,7 +15519,7 @@
     "service": 27218,
     "name": "Instagram Likes [ 100% real account ] [ Start - Instant ] [ Speed 200k/day 🚀 ] [ 365 Days Refill ] [ No Drop ]",
     "type": "Default",
-    "rate": "0.574",
+    "rate": "0.462",
     "min": 1,
     "max": 2000000,
     "dripfeed": false,
@@ -16443,7 +16443,7 @@
     "service": 28047,
     "name": "TikTok Followers [ Max 10M ] | Bot Accounts | No Refill ⚠️ | Instant Start | Day 100K 🚀",
     "type": "Default",
-    "rate": "1.057",
+    "rate": "1.113",
     "min": 10,
     "max": 10000000,
     "dripfeed": false,
@@ -16455,7 +16455,7 @@
     "service": 28048,
     "name": "TikTok Followers  [ Max 1M ] | Real &amp; Bot Accounts | No Refill ⚠️ | Instant Start | Day 100K 🚀",
     "type": "Default",
-    "rate": "1.071",
+    "rate": "1.148",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -17468,7 +17468,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views"
   },
   {
@@ -17480,7 +17480,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views"
   },
   {
@@ -17492,7 +17492,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views"
   },
   {
@@ -17504,7 +17504,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views"
   },
   {
@@ -17751,7 +17751,7 @@
     "service": 28854,
     "name": "Facebook Post Reaction [ Love ❤️ ] [ Speed 10kk/day ] [ Max 100K ] No Refill [ Cancel Button ]",
     "type": "Default",
-    "rate": "0.168",
+    "rate": "0.224",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -17763,7 +17763,7 @@
     "service": 28855,
     "name": "Facebook Post Reaction [ Care 🤗 ] [ Speed 10kk/day ] [ Max 100K ] No Refill [ Cancel Button ]",
     "type": "Default",
-    "rate": "0.196",
+    "rate": "0.252",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -17775,7 +17775,7 @@
     "service": 28856,
     "name": "Facebook Post Reaction [ Wow 😲] [ Speed 10kk/day ] [ Max 100K ] No Refill [ Cancel Button ]",
     "type": "Default",
-    "rate": "0.21",
+    "rate": "0.28",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -17787,7 +17787,7 @@
     "service": 28857,
     "name": "Facebook Post Reaction [ Haha 😂] [ Speed 10kk/day ] [ Max 100K ] No Refill [ Cancel Button ]",
     "type": "Default",
-    "rate": "0.196",
+    "rate": "0.252",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -17799,7 +17799,7 @@
     "service": 28859,
     "name": "Facebook Post Reaction [ Angry 🤬 ] [ Max 100K ] | Cancel Enable | No Refill ⚠️ | Day 10K",
     "type": "Default",
-    "rate": "0.196",
+    "rate": "0.252",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
@@ -18099,7 +18099,7 @@
     "service": 29033,
     "name": "TikTok Video Views | Non-Drop | Instant Start | 600M - 200M/Day 🕵 𝗔𝗟𝗪𝗔𝗬𝗦 𝗦𝗧𝗔𝗕𝗟𝗘",
     "type": "Default",
-    "rate": "0.07",
+    "rate": "0.084",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -18555,12 +18555,12 @@
     "service": 29322,
     "name": "Tiktok Followers - 300k/day - NO refill",
     "type": "Default",
-    "rate": "1.414",
+    "rate": "5.04",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "➡️ TikTok Followers"
   },
   {
@@ -18579,7 +18579,7 @@
     "service": 29326,
     "name": "Tiktok Views [ Working ] [ Fast ] [ Very less Drop]",
     "type": "Default",
-    "rate": "0.07",
+    "rate": "0.084",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -18591,7 +18591,7 @@
     "service": 29330,
     "name": "Tiktok Views [ Super Fast ]",
     "type": "Default",
-    "rate": "0.07",
+    "rate": "0.084",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -18603,7 +18603,7 @@
     "service": 29331,
     "name": "𝓝𝙚𝔀 TikTok Views ~ [ Max 100M |♻️ R30D ~ 500K/Days ] ⏰: 𝐈𝐍𝐒𝐓𝐀𝐍𝐓",
     "type": "Default",
-    "rate": "0.07",
+    "rate": "0.084",
     "min": 100,
     "max": 100000000,
     "dripfeed": false,
@@ -18615,7 +18615,7 @@
     "service": 29335,
     "name": "TikTok Video Views [ Trending + Viral Views] [ Speed 30-50k/hour]",
     "type": "Default",
-    "rate": "0.07",
+    "rate": "0.084",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -18627,7 +18627,7 @@
     "service": 29333,
     "name": "TikTok Video Views  Super Fast [ Emergency ] [ 0.01$ ]",
     "type": "Default",
-    "rate": "0.168",
+    "rate": "0.238",
     "min": 100,
     "max": 10000000,
     "dripfeed": false,
@@ -19052,7 +19052,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Video Views [ NEWS ] ᴺᴱᵂ"
   },
   {
@@ -19184,7 +19184,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Tiktok Followers [ Recommended ⭐ ] ᴺᴱᵂ"
   },
   {
@@ -19592,7 +19592,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ 04.03.2026 UPDATE ] ᴺᴱᵂ"
   },
   {
@@ -21507,7 +21507,7 @@
     "service": 32256,
     "name": "Facebook - Post Reactions ( Love ❤️ ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21519,7 +21519,7 @@
     "service": 32257,
     "name": "Facebook - Post Reactions ( Care 🤗 ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21603,7 +21603,7 @@
     "service": 38500,
     "name": "Facebook - Post Reactions ( Wow 😯 ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21615,7 +21615,7 @@
     "service": 38501,
     "name": "Facebook - Post Reactions ( HaHa 😂 ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21627,7 +21627,7 @@
     "service": 38502,
     "name": "Facebook - Post Reactions ( Sad 😢 ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21639,7 +21639,7 @@
     "service": 38503,
     "name": "Facebook - Post Reactions ( Angry 😡 ) ( Max Base 10K ) ( 0-10 Minutes ) ( 1K-10K/Day ) ( No Refill )",
     "type": "Default",
-    "rate": "0.107",
+    "rate": "0.1316",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -21968,7 +21968,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "New Tiktok Followers(Provider)"
   },
   {
@@ -21980,7 +21980,7 @@
     "max": 25000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "New Tiktok Followers(Provider)"
   },
   {
@@ -22064,7 +22064,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": true,
-    "cancel": false,
+    "cancel": true,
     "category": "🔥 TikTok Follow — Main Provider | [Real Old Accounts] | Nondrop🚀"
   },
   {
@@ -22263,7 +22263,7 @@
     "service": 32873,
     "name": "TikTok Custom Comments [ Instant ]",
     "type": "Custom Comments",
-    "rate": "4.844",
+    "rate": "8.932",
     "min": 5,
     "max": 10000,
     "dripfeed": false,
@@ -22352,7 +22352,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Fast and cheap ]"
   },
   {
@@ -22875,7 +22875,7 @@
     "service": 33495,
     "name": "Facebook Post Reactions [Care] [1K/D] [0-1/H]",
     "type": "Default",
-    "rate": "0.095",
+    "rate": "0.1207",
     "min": 10,
     "max": 200000,
     "dripfeed": false,
@@ -22887,7 +22887,7 @@
     "service": 33496,
     "name": "Facebook Post Reactions [Love] [1K/D] [0-1/H]",
     "type": "Default",
-    "rate": "0.095",
+    "rate": "0.1207",
     "min": 10,
     "max": 200000,
     "dripfeed": false,
@@ -22899,7 +22899,7 @@
     "service": 33497,
     "name": "Facebook Post Reactions [Like] [1K/D] [0-1/H]",
     "type": "Default",
-    "rate": "0.0923",
+    "rate": "0.1169",
     "min": 50,
     "max": 200000,
     "dripfeed": false,
@@ -23667,7 +23667,7 @@
     "service": 34265,
     "name": "Tiktok Followers [50-100K/D] [0-1/H] [Different Service]",
     "type": "Default",
-    "rate": "1.0565",
+    "rate": "1.6935",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -25265,7 +25265,7 @@
     "type": "Default",
     "rate": "4.158",
     "min": 10,
-    "max": 100000,
+    "max": 130000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -43292,7 +43292,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 🚀 ] ᴺᴱᵂ"
   },
   {
@@ -43304,7 +43304,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 🚀 ] ᴺᴱᵂ"
   },
   {
@@ -46732,7 +46732,7 @@
     "name": "Youtube - Shorts Likes [ CHEAPEST ] [ NO REFILL ] [ MAX - 50k ] INSTANT",
     "type": "Default",
     "rate": "0.98",
-    "min": 20,
+    "min": 10,
     "max": 50000,
     "dripfeed": false,
     "refill": false,
@@ -46747,7 +46747,7 @@
     "min": 10,
     "max": 100000,
     "dripfeed": false,
-    "refill": true,
+    "refill": false,
     "cancel": false,
     "category": "➖ YouTube Shorts"
   },
@@ -51288,18 +51288,6 @@
     "category": "💬 Comments - High Quality Targeted"
   },
   {
-    "service": 39196,
-    "name": "Instagram Followers [1h - 50k/d - 500k] [MQ] ⛔",
-    "type": "Default",
-    "rate": "2.478",
-    "min": 10,
-    "max": 500000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Instagram - Followers [General]"
-  },
-  {
     "service": 39197,
     "name": "----------------------------------------------------------------------",
     "type": "Default",
@@ -51315,7 +51303,7 @@
     "service": 39198,
     "name": "Instagram Followers [1h - 1k/d - 10k] [LQ]",
     "type": "Default",
-    "rate": "2.884",
+    "rate": "2.59",
     "min": 50,
     "max": 20000,
     "dripfeed": false,
@@ -51327,7 +51315,7 @@
     "service": 39199,
     "name": "Instagram Followers [1h - 1k/d - 10k] [r30] [LQ] ♻",
     "type": "Default",
-    "rate": "5.152",
+    "rate": "4.69",
     "min": 50,
     "max": 10000,
     "dripfeed": false,
@@ -51495,7 +51483,7 @@
     "service": 39213,
     "name": "Instagram Followers [1h - 3k/d - 50k] [r30] [MQ] ♻",
     "type": "Default",
-    "rate": "6.622",
+    "rate": "5.964",
     "min": 10,
     "max": 500000,
     "dripfeed": false,
@@ -52332,30 +52320,6 @@
     "category": "Instagram - Followers [Japan]"
   },
   {
-    "service": 39285,
-    "name": "----------------------------------------------------------------------",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 10000,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "Instagram - Followers [Japan]"
-  },
-  {
-    "service": 39288,
-    "name": "----------------------------------------------------------------------",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 10000,
-    "max": 10000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": false,
-    "category": "Instagram - Followers [Japan]"
-  },
-  {
     "service": 39293,
     "name": "Instagram Followers [1h - 1k/d - 1k] [Korea] [HQ]",
     "type": "Default",
@@ -52647,7 +52611,7 @@
     "service": 39317,
     "name": "Instagram Likes [1h - 100k/d - 1m] [r30] [LQ] ♻⛔",
     "type": "Default",
-    "rate": "0.532",
+    "rate": "0.392",
     "min": 1,
     "max": 1000000,
     "dripfeed": false,
@@ -54423,7 +54387,7 @@
     "service": 39465,
     "name": "Instagram Auto Likes [1h - 300k/d - 1m] [r30] [Same as ID 484] [MQ] ⛔",
     "type": "Subscriptions",
-    "rate": "0.532",
+    "rate": "0.392",
     "min": 1,
     "max": 1000000,
     "dripfeed": false,
@@ -54869,10 +54833,10 @@
     "type": "Default",
     "rate": "1.512",
     "min": 100,
-    "max": 50000000,
+    "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Instagram - Views [Korea]"
   },
   {
@@ -60389,7 +60353,7 @@
     "type": "Default",
     "rate": "0.112",
     "min": 100,
-    "max": 10000000,
+    "max": 100000000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -60411,9 +60375,9 @@
     "service": 40398,
     "name": "TikTok Video Views [1h - 100k/d - 10m] ⛔",
     "type": "Default",
-    "rate": "0.0336",
+    "rate": "0.0369",
     "min": 100,
-    "max": 10000000,
+    "max": 100000000,
     "dripfeed": false,
     "refill": false,
     "cancel": true,
@@ -60497,10 +60461,10 @@
     "type": "Default",
     "rate": "0.0336",
     "min": 100,
-    "max": 2147483647,
+    "max": 8000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views [General]"
   },
   {
@@ -60644,7 +60608,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers [General]"
   },
   {
@@ -60764,7 +60728,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers [Arab]"
   },
   {
@@ -60860,7 +60824,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers [Canada]"
   },
   {
@@ -60992,7 +60956,7 @@
     "max": 10000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers [Japan]"
   },
   {
@@ -61095,12 +61059,12 @@
     "service": 40465,
     "name": "TikTok Followers [1h - 30k/d - 1m] [r30] [Turkey] [LQ] ⛔",
     "type": "Default",
-    "rate": "2.268",
+    "rate": "8.064",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Followers [Turkey]"
   },
   {
@@ -61459,8 +61423,8 @@
     "min": 10,
     "max": 100000,
     "dripfeed": false,
-    "refill": true,
-    "cancel": true,
+    "refill": false,
+    "cancel": false,
     "category": "TikTok - Shares [General]"
   },
   {
