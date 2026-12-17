@@ -535,7 +535,7 @@
     "min": 100,
     "max": 400000,
     "dripfeed": false,
-    "refill": false,
+    "refill": true,
     "cancel": true,
     "category": "[stable during updates] YouTube Views • The Most Stable as of September"
   },
@@ -4748,7 +4748,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [Cheapest]"
   },
   {
@@ -4760,7 +4760,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [Cheapest]"
   },
   {
@@ -10515,7 +10515,7 @@
     "service": 17598,
     "name": "Instagram - Followers | MQ 1M | Mix | High Quality | Speed 30-40K/D | 0-1/H 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.6802",
+    "rate": "0.3864",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -12651,7 +12651,7 @@
     "service": 16463,
     "name": "Instagram - Reels Likes + Impression + Reach | MQ 50K | Instant | Speed 1-2K/Hour 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.8696",
+    "rate": "0.8694",
     "min": 100,
     "max": 100000,
     "dripfeed": false,
@@ -17331,9 +17331,9 @@
     "service": 33597,
     "name": "Whatsapp Channel Members",
     "type": "Default",
-    "rate": "0.2957",
+    "rate": "2.5133",
     "min": 10,
-    "max": 20000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
     "cancel": false,
@@ -20984,7 +20984,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -20996,7 +20996,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -21008,7 +21008,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -21020,7 +21020,7 @@
     "max": 500000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Facebook Followers [ Profile Data ] [ Different SPEED ]"
   },
   {
@@ -21063,7 +21063,7 @@
     "service": 31467,
     "name": "👥 Instagram Bot Followers | No Refill | ❌ No Guarantee",
     "type": "Default",
-    "rate": "0.756",
+    "rate": "0.434",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -43152,18 +43152,6 @@
     "category": "YouTube Shorts Likes [ Subscription ]"
   },
   {
-    "service": 38464,
-    "name": "Facebook - Followers ( HQ Page Data ) ( Max 50K ) ( Instant ) ( 10K/Day ) ( R30 )",
-    "type": "Default",
-    "rate": "0.1463",
-    "min": 100,
-    "max": 100000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Facebook - Followers ( HQ Page Data )"
-  },
-  {
     "service": 38465,
     "name": "Facebook - Followers ( HQ Page Data ) ( Max 50K ) ( Instant ) ( 20K/Day ) ( R30 )",
     "type": "Default",
@@ -60375,7 +60363,7 @@
     "service": 40398,
     "name": "TikTok Video Views [1h - 100k/d - 10m] ⛔",
     "type": "Default",
-    "rate": "0.0374",
+    "rate": "0.038",
     "min": 100,
     "max": 100000000,
     "dripfeed": false,
@@ -77751,7 +77739,7 @@
     "service": 41866,
     "name": "Facebook Followers [1h - 1-50k/d - 50k] [Page - Profile] ⛔",
     "type": "Default",
-    "rate": "0.4745",
+    "rate": "0.4403",
     "min": 10,
     "max": 50000,
     "dripfeed": false,
