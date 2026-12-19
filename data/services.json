@@ -1,5 +1,53 @@
 [
   {
+    "service": 43202,
+    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [7 Days Non Drop] ✅",
+    "type": "Default",
+    "rate": "5.04",
+    "min": 10,
+    "max": 70000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": true,
+    "category": "Telegram Premium Members"
+  },
+  {
+    "service": 43203,
+    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [14 Days Non Drop] ✅",
+    "type": "Default",
+    "rate": "8.68",
+    "min": 10,
+    "max": 20000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": true,
+    "category": "Telegram Premium Members"
+  },
+  {
+    "service": 43204,
+    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [30-60 Days Non Drop] ✅",
+    "type": "Default",
+    "rate": "18.90",
+    "min": 10,
+    "max": 20000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": true,
+    "category": "Telegram Premium Members"
+  },
+  {
+    "service": 43205,
+    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [90-180 Days Non Drop] ✅",
+    "type": "Default",
+    "rate": "39.20",
+    "min": 10,
+    "max": 20000,
+    "dripfeed": false,
+    "refill": false,
+    "cancel": true,
+    "category": "Telegram Premium Members"
+  },
+  {
     "service": 43206,
     "name": "Telegram Negative Reactions [👎🤮💩🤬😢😱] [Speed: 20K/Day] [Max: 1M] ✅",
     "type": "Default",
@@ -1383,12 +1431,12 @@
     "service": 36818,
     "name": "TikTok Video Views | Slow Speed | Speed 500K/D",
     "type": "Default",
-    "rate": "0.087",
+    "rate": "0.0637",
     "min": 100,
-    "max": 10000,
+    "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok Views"
   },
   {
@@ -1479,12 +1527,12 @@
     "service": 36836,
     "name": "TikTok Video Views | Instant!",
     "type": "Default",
-    "rate": "0.728",
+    "rate": "0.1092",
     "min": 100,
-    "max": 1000000,
+    "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok Views"
   },
   {
@@ -1587,12 +1635,12 @@
     "service": 36833,
     "name": "TikTok Video Views | Instant Fast! | Speed 1M/D",
     "type": "Default",
-    "rate": "0.1826",
+    "rate": "0.1638",
     "min": 100,
-    "max": 10000000,
+    "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok Views"
   },
   {
@@ -2739,7 +2787,7 @@
     "service": 35542,
     "name": "Instagram Italy Female Followers [Real] [No Drop] [1K/D] [0-1/H]",
     "type": "Default",
-    "rate": "22.2442",
+    "rate": "20.4252",
     "min": 10,
     "max": 2500,
     "dripfeed": false,
@@ -2751,7 +2799,7 @@
     "service": 35544,
     "name": "Instagram Italy Followers [Real] [No Drop] [1K/D] [0-1/H]",
     "type": "Default",
-    "rate": "22.2442",
+    "rate": "20.4252",
     "min": 10,
     "max": 5000,
     "dripfeed": false,
@@ -19992,18 +20040,6 @@
     "category": "NEW - Instagram USA Services"
   },
   {
-    "service": 30223,
-    "name": "Instagram USA Follower [10K] [Instant - Fast] [R30]",
-    "type": "Default",
-    "rate": "6.7165",
-    "min": 10,
-    "max": 1000000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "NEW - Instagram USA Services"
-  },
-  {
     "service": 30226,
     "name": "Instagram Korean Likes [Real Exclusive] [30 Days Refill] [1K/D] [Instant][50K]",
     "type": "Default",
@@ -33416,7 +33452,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": true,
-    "cancel": false,
+    "cancel": true,
     "category": "Youtube Services"
   },
   {
@@ -56631,8 +56667,8 @@
     "service": 39731,
     "name": "YouTube High Speed Views [1h - 50k/d - 10m] [r30] [Min 10k]",
     "type": "Default",
-    "rate": "0.924",
-    "min": 10000,
+    "rate": "0.9075",
+    "min": 500,
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
@@ -73294,53 +73330,5 @@
     "refill": true,
     "cancel": false,
     "category": "Telegram Members | Refill Button"
-  },
-  {
-    "service": 43202,
-    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [7 Days Non Drop] ✅",
-    "type": "Default",
-    "rate": "5.04",
-    "min": 10,
-    "max": 70000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Telegram Premium Members"
-  },
-  {
-    "service": 43203,
-    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [14 Days Non Drop] ✅",
-    "type": "Default",
-    "rate": "8.68",
-    "min": 10,
-    "max": 20000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Telegram Premium Members"
-  },
-  {
-    "service": 43204,
-    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [30-60 Days Non Drop] ✅",
-    "type": "Default",
-    "rate": "18.90",
-    "min": 10,
-    "max": 20000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Telegram Premium Members"
-  },
-  {
-    "service": 43205,
-    "name": "Telegram Premium Members + Views [Speed: 10K/Day] [90-180 Days Non Drop] ✅",
-    "type": "Default",
-    "rate": "39.20",
-    "min": 10,
-    "max": 20000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Telegram Premium Members"
   }
 ]
