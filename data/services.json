@@ -33452,7 +33452,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": true,
-    "cancel": true,
+    "cancel": false,
     "category": "Youtube Services"
   },
   {
@@ -55396,7 +55396,7 @@
     "name": "YouTube Shorts Views [1h - 1m/d - 2b] [r365]",
     "type": "Default",
     "rate": "1.092",
-    "min": 100,
+    "min": 500,
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
