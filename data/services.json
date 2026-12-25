@@ -33308,7 +33308,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": true,
-    "cancel": false,
+    "cancel": true,
     "category": "Youtube Services"
   },
   {
@@ -71755,7 +71755,7 @@
     "min": 20,
     "max": 1000000,
     "dripfeed": false,
-    "refill": true,
+    "refill": false,
     "cancel": true,
     "category": "İnstagram Followers(Server2) (İNDİAN Mix B %15) (Always Refill )50K-100K Days Speed"
   },
@@ -71791,7 +71791,7 @@
     "min": 20,
     "max": 1000000,
     "dripfeed": false,
-    "refill": true,
+    "refill": false,
     "cancel": true,
     "category": "İnstagram Followers(Server2) (İNDİAN Mix B %15) (Always Refill )50K-100K Days Speed"
   },
