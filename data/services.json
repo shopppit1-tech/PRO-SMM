@@ -2223,7 +2223,7 @@
     "service": 13494,
     "name": "Youtube - Likes | MQ 50K | 0-1 Hour | Speed 30K/D 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.3276",
+    "rate": "0.3458",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -2451,7 +2451,7 @@
     "service": 11118,
     "name": "Youtube - Likes | MQ 100K | 0-30 Minutes 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.7877",
+    "rate": "0.8309",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -8715,24 +8715,24 @@
     "service": 5171,
     "name": "TikTok - Views | MQ 5M | 0-15Min 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.0971",
+    "rate": "0.1141",
     "min": 100,
-    "max": 100000000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
     "service": 3231,
     "name": "TikTok - Views | MQ 10M | 0-30Min 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.0971",
+    "rate": "0.1141",
     "min": 100,
-    "max": 100000000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok - Views"
   },
   {
@@ -9351,12 +9351,12 @@
     "service": 6058,
     "name": "TikTok - Views | MQ 100M | 0-30Min | Recommended🔥🔥🔝",
     "type": "Default",
-    "rate": "0.0971",
+    "rate": "0.1141",
     "min": 100,
-    "max": 100000000,
+    "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Testing TikTok"
   },
   {
@@ -19796,7 +19796,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Refill Button Working 💫 ] ᴺᴱᵂ"
   },
   {
@@ -20336,7 +20336,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Cheapest 💫 ] ᴺᴱᵂ"
   },
   {
@@ -20372,7 +20372,7 @@
     "max": 2147483647,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Tiktok Views [ Best Price ] ᴺᴱᵂ"
   },
   {
@@ -51820,7 +51820,7 @@
     "name": "Instagram Followers [1h - 1k/d - 10k] [LQ]",
     "type": "Default",
     "rate": "2.5763",
-    "min": 100,
+    "min": 50,
     "max": 50000,
     "dripfeed": false,
     "refill": false,
