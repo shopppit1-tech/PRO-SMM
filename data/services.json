@@ -4191,12 +4191,12 @@
     "service": 36431,
     "name": "Instagram Auto Random Comments [High Quality] [200-1K/D] [Instant]",
     "type": "Subscriptions",
-    "rate": "4.032",
+    "rate": "4.3008",
     "min": 10,
     "max": 10000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Instagram Comments [Random]"
   },
   {
@@ -4268,7 +4268,7 @@
     "max": 10000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Instagram Comments Likes"
   },
   {
@@ -8192,7 +8192,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Likes"
   },
   {
@@ -8204,7 +8204,7 @@
     "max": 10000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Likes"
   },
   {
@@ -8283,7 +8283,7 @@
     "service": 17790,
     "name": "Tiktok - Likes | MQ 100K | Low Drop | Speed 100K/D | 0-1H 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.7796",
+    "rate": "1.0752",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -8324,7 +8324,7 @@
     "max": 100000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Likes"
   },
   {
@@ -8432,7 +8432,7 @@
     "max": 50000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok - Likes"
   },
   {
@@ -10071,7 +10071,7 @@
     "service": 17795,
     "name": "Tiktok - Likes | MQ 5K | High Quality | No Drop | Super Instant 🔥🔥🔝",
     "type": "Default",
-    "rate": "0.8064",
+    "rate": "1.0752",
     "min": 10,
     "max": 100000,
     "dripfeed": false,
@@ -19836,18 +19836,6 @@
     "category": "Tiktok Views [ Refill Button Working 💫 ] ᴺᴱᵂ"
   },
   {
-    "service": 30106,
-    "name": "Instagram Followers [ Max 200K ] | Real Accounts | Non Drop | 60 Days ♻️ | Instant Start | Day 100K 🚀",
-    "type": "Default",
-    "rate": "1.40",
-    "min": 100,
-    "max": 200000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "Instagram Followers [ Refill Button Working 💫 ] ᴺᴱᵂ"
-  },
-  {
     "service": 30114,
     "name": "Instagram Followers [ Max 10K ] | HQ Accounts | Cancel Enable | No Refill ⚠️ | Instant Start | Day 10K 🚀",
     "type": "Default",
@@ -20252,7 +20240,7 @@
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "TikTok Like"
   },
   {
@@ -21356,7 +21344,7 @@
     "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "TikTok Likes [ 100% Real Account - Low Drop ] ᴺᴱᵂ"
   },
   {
@@ -24099,12 +24087,12 @@
     "service": 33649,
     "name": "Instagram Likes [Real] [No Drop] [30 Days Refill] [10K/D] [0-10/M]",
     "type": "Default",
-    "rate": "0.5376",
+    "rate": "0.4704",
     "min": 10,
     "max": 1000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": true,
+    "cancel": false,
     "category": "Instagram Likes [No Drop] [Different Warranties]"
   },
   {
@@ -33459,7 +33447,7 @@
     "service": 37615,
     "name": "YouTube WatchTime • 3-4% drop as of October 14th 2026 • start 0-24h • 2-4k/day • 60 minutes+ videos • 1000 order = 1000 hours • 30R/P",
     "type": "Default",
-    "rate": "19.11",
+    "rate": "30.80",
     "min": 100,
     "max": 4000,
     "dripfeed": false,
@@ -57135,7 +57123,7 @@
     "service": 40202,
     "name": "YouTube Watchtime [24h - 2-4k/d - 4k] [r30] [60 Min+ Video]",
     "type": "Default",
-    "rate": "23.772",
+    "rate": "37.80",
     "min": 100,
     "max": 4000,
     "dripfeed": false,
@@ -59451,7 +59439,7 @@
     "service": 40415,
     "name": "TikTok Likes [1h - 20k/d - 2b] ⛔",
     "type": "Default",
-    "rate": "0.2638",
+    "rate": "0.2879",
     "min": 10,
     "max": 50000,
     "dripfeed": false,
