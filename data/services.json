@@ -1024,8 +1024,8 @@
     "name": "YouTube 20K+/day Views with up to 60 minutes start • external + browse + suggested • 100% non drop • LifeTime",
     "type": "Default",
     "rate": "1.274",
-    "min": 100,
-    "max": 100000000,
+    "min": 500,
+    "max": 10000000,
     "dripfeed": false,
     "refill": false,
     "cancel": false,
@@ -11775,7 +11775,7 @@
     "service": 6749,
     "name": "Instagram - Followers | MQ 50K | Speed 5K P/D | Non Drop 🔥🔥🔝",
     "type": "Default",
-    "rate": "5.9878",
+    "rate": "5.988",
     "min": 50,
     "max": 500000,
     "dripfeed": false,
@@ -14276,7 +14276,7 @@
     "max": 10000000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "Telegram - Views"
   },
   {
@@ -22700,14 +22700,14 @@
     "max": 100000,
     "dripfeed": false,
     "refill": false,
-    "cancel": false,
+    "cancel": true,
     "category": "❤️💎 Instagram Likes — Premium Real Accounts | Max:3M | Instant Start | Provider🔥"
   },
   {
     "service": 39080,
     "name": "⭐❤️ Instagram Likes — Fast İg Like ---  Indian Mix Like  | Always Working",
     "type": "Default",
-    "rate": "0.378",
+    "rate": "0.336",
     "min": 10,
     "max": 3000000,
     "dripfeed": false,
@@ -55396,8 +55396,8 @@
     "name": "YouTube Views [1h - 20k/d - 100m] [r365] [External + Browse + Suggested]",
     "type": "Default",
     "rate": "0.924",
-    "min": 100,
-    "max": 100000000,
+    "min": 500,
+    "max": 10000000,
     "dripfeed": false,
     "refill": false,
     "cancel": false,
@@ -59352,18 +59352,6 @@
     "category": "YouTube - Comment Likes [General]"
   },
   {
-    "service": 40396,
-    "name": "TikTok Video Views [1h - 50k/d - 50k] [r30]",
-    "type": "Default",
-    "rate": "0.112",
-    "min": 100,
-    "max": 10000000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
-    "category": "TikTok - Views [General]"
-  },
-  {
     "service": 40397,
     "name": "----------------------------------------------------------------------",
     "type": "Default",
@@ -59373,18 +59361,6 @@
     "dripfeed": false,
     "refill": false,
     "cancel": false,
-    "category": "TikTok - Views [General]"
-  },
-  {
-    "service": 40398,
-    "name": "TikTok Video Views [1h - 100k/d - 10m] ⛔",
-    "type": "Default",
-    "rate": "0.0364",
-    "min": 100,
-    "max": 100000000,
-    "dripfeed": false,
-    "refill": false,
-    "cancel": true,
     "category": "TikTok - Views [General]"
   },
   {
@@ -69435,7 +69411,7 @@
     "service": 41884,
     "name": "Facebook Comments Random [1h - 200/d - 200] [Turkish]",
     "type": "Default",
-    "rate": "53.20",
+    "rate": "67.4415",
     "min": 5,
     "max": 200,
     "dripfeed": false,
